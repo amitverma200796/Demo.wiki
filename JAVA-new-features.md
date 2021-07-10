@@ -1,0 +1,20 @@
+* Lamda Expression [Answer](https://github.com/amresh087/newronaRepos/wiki/Lambda-Expression)
+
+* Default method in interface [Answer](https://github.com/amresh087/newronaRepos/wiki/default-method)
+
+* Static method in interface
+
+* Functional Interface and Predefined functional interface(Predicate , function, consumer) [Answer](https://github.com/amresh087/newronaRepos/wiki/Predefined-functional-interface)
+
+* **:  :** (double colon operator ) is purpose of method reference and constructor reference [Answer](https://www.geeksforgeeks.org/double-colon-operator-in-java/)
+
+* Stream Api [Answer](https://github.com/amresh087/newronaRepos/wiki/Stream-api)
+
+* Date and Time Api (Joda Api)
+
+### Java 8 come with major changes they are force on three step
+
+1. To simplify programming
+1. To Enable functional programming benefits in java 
+1. To Enable parallel process or programming in java   
+ 
