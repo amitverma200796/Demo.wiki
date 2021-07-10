@@ -1,0 +1,26 @@
+Qu. Program for array rotation [Answer](https://github.com/amresh087/Data-structure/blob/master/DS1_RotateArray.java)
+
+Qu. Program to cyclically rotate an array by one [Answer](https://github.com/amresh087/Data-structure/blob/master/DS2_CyclicallyRotateArray.java)
+
+Qu. Search an element in a sorted and rotated array [Answer](https://github.com/amresh087/Data-structure/blob/master/DS3_SearchSortedArray.java)
+
+Qu. Given a sorted and rotated array, find if there is a pair with a given sum [Answer](https://github.com/amresh087/Data-structure/blob/master/DS4_PairInSortedRotated.java)
+
+Qu. Write code for your stock.[Answer]()
+
+
+Algo good link [answer](https://www.hackerearth.com/practice/algorithms/graphs/hamiltonian-path/tutorial/)
+
+//=========== top interveiw algo=====================
+
+**String/Array**
+
+1. Reverse an array without affecting special characters.[Answer](https://github.com/amresh087/Data-structure/blob/master/ReverseStringWithoutSpecialChar.java)
+
+2.  Count triplets with sum smaller than a given value [Answer](https://github.com/amresh087/Data-structure/blob/master/DS6_CountTripletsSum.java)
+
+3. Pythagorean Triplet in an array [Answer](https://github.com/amresh087/Data-structure/blob/master/DS7_PythagoreanTriplet.java)
+
+4. Length of the largest subarray with contiguous elements [Answer](https://github.com/amresh087/Data-structure/blob/master/DS9_LargestSubArray2.java)
+
+
