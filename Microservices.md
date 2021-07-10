@@ -1,0 +1,23 @@
+ Qu. List down the advantages of Microservices Architecture.
+
+Qu. What do you know about Microservices?
+
+Qu. What are the features of Microservices?
+
+Qu. How does Microservice Architecture work?
+
+Qu. What is Spring Cloud?
+
+Qu. What problems are solved by Spring Cloud?
+
+Qu. Wt is Api Gateway (Zuul) ?
+
+Qu. Wt is service Repository(Eureka, consule)?
+
+Qu. Wt is Hystrix and HystrixDasbord?
+
+Qu. Wt is Kibana?
+
+Qu. Wt is Ribban?
+
+Qu. Wt is Feign client?
